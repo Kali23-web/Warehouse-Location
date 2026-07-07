@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Ambatugrow logo</title>
+  <circle cx="60" cy="60" r="56" fill="#2F6B33"/>
+  <path d="M46 26C38 34 32 44 32 58c0 18 10 28 28 28s28-10 28-28c0-14-6-24-14-32" fill="#A7D28B"/>
+  <g fill="#F2CF7D">
+    <path d="M52 24l-6 10 8-2-2-8Z"/>
+    <path d="M68 24l6 10-8-2 2-8Z"/>
+    <path d="M45 38l-8 8 10-2-2-6Z"/>
+    <path d="M75 38l8 8-10-2 2-6Z"/>
+    <path d="M58 58l-6 10 8-2-2-8Z"/>
+    <path d="M62 58l6 10-8-2 2-8Z"/>
+  </g>
+  <path d="M60 52c-6 6-10 12-10 20s4 10 10 10 10-2 10-10-4-14-10-20Z" fill="#FFFFFF" opacity="0.15"/>
+</svg>
